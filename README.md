@@ -13,6 +13,8 @@ An interactive, 3D learning platform that teaches **Spring Boot from absolute ze
 [![Three.js](https://img.shields.io/badge/Three.js-R3F-000000?logo=threedotjs&logoColor=white)](https://docs.pmnd.rs/react-three-fiber)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6DB33F.svg)](LICENSE)
 
+### 🔗 [**Live Demo →**](https://spring-forge.vercel.app)
+
 </div>
 
 ---
