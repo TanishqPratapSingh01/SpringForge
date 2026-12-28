@@ -60,7 +60,7 @@ It is designed for **absolute beginners** (no Spring experience needed, OOP is t
 
 ### Prerequisites
 
-- **Node.js** 18 or newer → [download here](https://nodejs.org)
+- **Node.js** — install the [current LTS release](https://nodejs.org). [Vite 7](https://vite.dev/blog/announcing-vite7) requires Node.js 20.19+ on the 20.x line or 22.12+ on newer lines.
 - **npm** (comes with Node.js)
 
 That's it. No Java, no database, no API keys — everything runs in the browser.
@@ -74,7 +74,8 @@ git clone https://github.com/TanishqPratapSingh01/SpringForge.git
 # 2. Enter the project folder
 cd SpringForge
 
-# 3. Install dependencies
+# 3. Check the active Node.js version before installing dependencies
+node --version
 npm install
 
 # 4. Start the development server
